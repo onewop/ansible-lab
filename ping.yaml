@@ -1,0 +1,7 @@
+- name: Test AWX connectivity
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Ping localhost
+      ansible.builtin.ping:
+
